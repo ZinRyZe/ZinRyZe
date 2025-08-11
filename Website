@@ -1,0 +1,14 @@
+echo "# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editors
+.vscode/
+.idea/
+
+# Ignore node_modules if any
+node_modules/
+
+# Ignore logs
+*.log
+" > .gitignore
